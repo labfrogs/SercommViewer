@@ -1,0 +1,108 @@
+<Window x:Class="SercommViewer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Sercomm Viewer" Height="800" Width="1200"
+        MinHeight="500" MinWidth="750">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <DockPanel Grid.Row="0" Margin="0,0,0,8">
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                <Button x:Name="ConnectButton" Content="Connect all" Click="Connect_Click" Padding="14,6" Margin="8,0,0,0" />
+                <Button x:Name="DisconnectButton" Content="Disconnect all" Click="Disconnect_Click" Padding="14,6" IsEnabled="False" Margin="8,0,0,0" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <TextBlock Text="Username" VerticalAlignment="Center" Margin="0,0,6,0" />
+                <TextBox x:Name="UsernameTextBox" Width="110" VerticalContentAlignment="Center" Margin="0,0,12,0" />
+                <TextBlock Text="Password" VerticalAlignment="Center" Margin="0,0,6,0" />
+                <PasswordBox x:Name="PasswordInput" Width="130" VerticalContentAlignment="Center" />
+            </StackPanel>
+        </DockPanel>
+
+        <TextBlock x:Name="StatusText" Grid.Row="1"
+                   Text="Enter credentials if required. HTTP is unencrypted; use only on a trusted LAN. Credentials are not saved."
+                   TextWrapping="Wrap" Margin="0,0,0,8" />
+
+        <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <UniformGrid Columns="4" Rows="2">
+                <Border Margin="4" Background="#202020" BorderBrush="#555555" BorderThickness="1">
+                    <DockPanel>
+                        <StackPanel DockPanel.Dock="Top" Margin="6,4">
+                            <TextBlock Text="Camera 1 (60201)" Foreground="White" FontWeight="Bold" />
+                            <TextBlock x:Name="Camera1Status" Text="Disconnected" Foreground="LightGray" TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                        <Image x:Name="Camera1Image" Stretch="Uniform" />
+                    </DockPanel>
+                </Border>
+                <Border Margin="4" Background="#202020" BorderBrush="#555555" BorderThickness="1">
+                    <DockPanel>
+                        <StackPanel DockPanel.Dock="Top" Margin="6,4">
+                            <TextBlock Text="Camera 2 (60202)" Foreground="White" FontWeight="Bold" />
+                            <TextBlock x:Name="Camera2Status" Text="Disconnected" Foreground="LightGray" TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                        <Image x:Name="Camera2Image" Stretch="Uniform" />
+                    </DockPanel>
+                </Border>
+                <Border Margin="4" Background="#202020" BorderBrush="#555555" BorderThickness="1">
+                    <DockPanel>
+                        <StackPanel DockPanel.Dock="Top" Margin="6,4">
+                            <TextBlock Text="Camera 3 (60203)" Foreground="White" FontWeight="Bold" />
+                            <TextBlock x:Name="Camera3Status" Text="Disconnected" Foreground="LightGray" TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                        <Image x:Name="Camera3Image" Stretch="Uniform" />
+                    </DockPanel>
+                </Border>
+                <Border Margin="4" Background="#202020" BorderBrush="#555555" BorderThickness="1">
+                    <DockPanel>
+                        <StackPanel DockPanel.Dock="Top" Margin="6,4">
+                            <TextBlock Text="Camera 4 (60204)" Foreground="White" FontWeight="Bold" />
+                            <TextBlock x:Name="Camera4Status" Text="Disconnected" Foreground="LightGray" TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                        <Image x:Name="Camera4Image" Stretch="Uniform" />
+                    </DockPanel>
+                </Border>
+                <Border Margin="4" Background="#202020" BorderBrush="#555555" BorderThickness="1">
+                    <DockPanel>
+                        <StackPanel DockPanel.Dock="Top" Margin="6,4">
+                            <TextBlock Text="Camera 5 (60205)" Foreground="White" FontWeight="Bold" />
+                            <TextBlock x:Name="Camera5Status" Text="Disconnected" Foreground="LightGray" TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                        <Image x:Name="Camera5Image" Stretch="Uniform" />
+                    </DockPanel>
+                </Border>
+                <Border Margin="4" Background="#202020" BorderBrush="#555555" BorderThickness="1">
+                    <DockPanel>
+                        <StackPanel DockPanel.Dock="Top" Margin="6,4">
+                            <TextBlock Text="Camera 6 (60206)" Foreground="White" FontWeight="Bold" />
+                            <TextBlock x:Name="Camera6Status" Text="Disconnected" Foreground="LightGray" TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                        <Image x:Name="Camera6Image" Stretch="Uniform" />
+                    </DockPanel>
+                </Border>
+                <Border Margin="4" Background="#202020" BorderBrush="#555555" BorderThickness="1">
+                    <DockPanel>
+                        <StackPanel DockPanel.Dock="Top" Margin="6,4">
+                            <TextBlock Text="Camera 7 (60207)" Foreground="White" FontWeight="Bold" />
+                            <TextBlock x:Name="Camera7Status" Text="Disconnected" Foreground="LightGray" TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                        <Image x:Name="Camera7Image" Stretch="Uniform" />
+                    </DockPanel>
+                </Border>
+                <Border Margin="4" Background="#202020" BorderBrush="#555555" BorderThickness="1">
+                    <DockPanel>
+                        <StackPanel DockPanel.Dock="Top" Margin="6,4">
+                            <TextBlock Text="Camera 8 (60208)" Foreground="White" FontWeight="Bold" />
+                            <TextBlock x:Name="Camera8Status" Text="Disconnected" Foreground="LightGray" TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                        <Image x:Name="Camera8Image" Stretch="Uniform" />
+                    </DockPanel>
+                </Border>
+            </UniformGrid>
+        </ScrollViewer>
+    </Grid>
+</Window>
+
